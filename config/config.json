@@ -1,0 +1,23 @@
+{
+  "development": {
+    "storage": "plaid_backend_dev.sqlite",
+    "dialect": "sqlite",
+    "define": {
+      "underscored": true
+    }
+  },
+  "test": {
+    "storage": "plaid_backend_test.sqlite",
+    "dialect": "sqlite",
+    "define": {
+      "underscored": true
+    }
+  },
+  "production": {
+    "storage": "plaid_backend_prod.sqlite",
+    "dialect": "sqlite",
+    "define": {
+      "underscored": true
+    }
+  }
+}
